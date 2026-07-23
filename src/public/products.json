@@ -1,0 +1,35 @@
+
+
+[
+  {
+    "id": 1,
+    "name": "MacBook",
+    "description": "Apple MacBook Neo A18",
+    "price": 99999,
+    "image": "https://rukminim2.flixcart.com/image/1920/1920/xif0q/computer/m/3/7/-original-imahayjpgztvrfyj.jpeg?q=90"
+  },
+  {
+    "name": "iphone",
+    "description": "Apple iPhone 17",
+    "price": 81900,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkY3PjkOZKQHgPdfiSOd5nLclQDONKmfP4Q&s"
+  },
+  {
+    "name": "Camera",
+    "description": "SONY ZV-E10K",
+    "price": 63990,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQQEFGDmLDofXhyNyKiorHHx3qctnnuc_INw&s"
+  },
+  {
+    "name": "AirPods",
+    "description": "Apple New AirPods Max Bluetooth Headset",
+    "price": 63990,
+    "image": "https://rukminim2.flixcart.com/image/1920/1920/kigbjbk0-0/headphone/z/m/a/mgyh3hn-a-apple-original-imafy8wbx4fvnv7q.jpeg?q=90"
+  },
+  {
+    "name": "Graphics Card",
+    "description": "GIGABYTE GeForce RTX 5070",
+    "price": 73857,
+    "image": "https://m.media-amazon.com/images/I/51QaFKJf3+L._SL1024_.jpg"
+  }
+]
